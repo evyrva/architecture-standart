@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64; rv:141.0) Gecko/20100101 Firefox/141.0" version="28.0.9">
+  <diagram name="Страница — 1" id="66mCvOEiwRBN3WbN_5ib">
+    <mxGraphModel dx="1426" dy="697" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lzbY_yLeZJYs8x03s8O--116" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="270" y="1280" width="1610" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--117" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="270" y="813.2" width="1610" height="446.8" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--118" value="Т1 - Сервис авторизации" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="290" y="840" width="330" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--119" value="&lt;span style=&quot;text-align: left;&quot;&gt;T2 - Сервис депозитов&lt;/span&gt;&lt;div style=&quot;text-align: left;&quot;&gt;Открытие депозитов онлайн&lt;/div&gt;" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=5;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="620" y="902" width="590" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--120" value="Интернет Банк" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="140" y="813.2" width="120" height="446.8" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--121" value="АБС" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1280" width="120" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--122" value="Q2" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=10;fillColor=#f5f5f5;strokeColor=#666666;fontSize=18;fontStyle=1;align=center;rounded=0;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="270" y="720" width="1150" height="74.4" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--123" value="T6 - Доработка клиента АБС" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=5;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1210" y="1300" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--124" value="Кол Центр" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1406" width="120" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--125" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="270" y="1406" width="1610" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--126" value="Сайт Банка" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1526" width="120" height="101" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--127" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="270" y="1526" width="1610" height="101" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--128" value="&lt;span style=&quot;text-align: left;&quot;&gt;T3 - Веб приложение интернет банка&lt;/span&gt;" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=5;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="290" y="990" width="330" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--129" value="&lt;span style=&quot;text-align: left;&quot;&gt;T4 - Панель администратора&lt;/span&gt;" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=5;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="620" y="1070" width="400" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--130" value="T7 - Доработка системы кол-центра" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=5;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="1426" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--131" value="&lt;span style=&quot;text-align: left;&quot;&gt;T8 - Доработка сайта банка&lt;/span&gt;" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=5;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="1547" width="400" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--132" value="&lt;span style=&quot;text-align: left;&quot;&gt;T9 - Сервис депозитов&lt;/span&gt;&lt;div style=&quot;text-align: left;&quot;&gt;Передача актуальных ставок по кредитам&lt;/div&gt;" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacing=5;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1210" y="1130" width="260" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="lzbY_yLeZJYs8x03s8O--133" value="Q3" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=10;fillColor=#f5f5f5;strokeColor=#666666;fontSize=18;fontStyle=1;align=center;rounded=0;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="720" width="480" height="74.4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
